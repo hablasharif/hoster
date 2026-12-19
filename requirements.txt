@@ -1,6 +1,5 @@
-flask>=3.0.0
-gunicorn>=22.0.0
-requests>=2.31.0
-PySocks>=1.7.1
-cloudscraper>=1.2.71
-cryptography>=42.0.0
+streamlit>=1.35
+requests
+cloudscraper
+cryptography
+flask
